@@ -1,2 +1,4 @@
-# java-explore-with-me
-Template repository for ExploreWithMe project.
+# java-explore-with-me (Афиша). 
+В этом приложение можно предложить какое-либо событие от выставки до похода в кино и собрать компанию для участия в нём.
+
+Ссылка на пулреквест - https://github.com/9138521930pv-prog/java-explore-with-me/pull/4
